@@ -12,6 +12,10 @@ Your financial data is **never** sent from the device by Wealth+. We do not oper
 
 The app offers the ability to set a passcode to protect access to your Wealth+ financial data. Once the password is set, it is stored in Apple's Secure Keychain where it is encrypted as described in Apple's security documentation (linked above). We will never send this passcode from the device to any servers and only Wealth+ will have access to this passcode. Upon reinstalling the app, the passcode will be cleared from the Secure Keychain. Should you lose your passcode, Wealth+ will not be able to recover it because we do not keep a copy of it (for security reasons).
 
+## Usage Analytics
+
+To ensure we can make Wealth+ the best application it can possibly be, we do employ the use of Google Analytics in the application for the purposes of understanding how users interact with the product (which feature are used most, errors encountered, etc.). Your financial data is **never** passed through Google Analytics and any usage information is 100% anonymous (we don't know who you are and there is no personal identifying info available to us through iOS - we like it that way).  
+
 If you have any questions, please contact me personally at aalittle@gmail.com. My goal is to make this policy as clear as can be.
 
 Sincerely,
