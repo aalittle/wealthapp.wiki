@@ -16,7 +16,11 @@ The app offers the ability to set a passcode to protect access to your Wealth+ f
 
 To ensure we can make Wealth+ the best application it can possibly be, we do employ the use of Google Analytics in the application for the purposes of understanding how users interact with the product (which feature are used most, errors encountered, etc.). Your financial data is **never** passed through Google Analytics and any usage information is 100% anonymous (we don't know who you are and there is no personal identifying info available to us through iOS - we like it that way).  
 
-If you have any questions, please contact me personally at aalittle@gmail.com. My goal is to make this policy as clear as can be.
+## iCloud Backup/Restore
+
+New in version 3.0, Wealth+ now offers the ability to backup your app data to Apple's iCloud assuming you're logged into iCloud on your device (using your Apple ID). Should you choose to partake in this feature, rest assured that your data only travels to Apple servers and follows the security guidelines outlined in [Apple's "iOS Security" document](https://www.apple.com/business/docs/iOS_Security_Guide.pdf). Your data is never available to the Wealth+ team as it is stored in an iCloud storage area that is only available to devices logged in with your Apple ID.  
+
+If you have any questions, please contact me personally at projectdosomething@gmail.com - Wealth+ is part of the Simple Bytes family of apps. My goal is to make this policy as clear as can be.
 
 Sincerely,
 
