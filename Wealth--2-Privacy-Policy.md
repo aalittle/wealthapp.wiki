@@ -1,3 +1,5 @@
+# Deprecated in favour of: http://aalittle.github.io/wealthplus2_privacypolicy.html
+
 # Wealth+ 2 Privacy Policy
 
 Updated on April 20, 2019: Launch of Wealth+ 2.
