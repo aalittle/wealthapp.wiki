@@ -1,14 +1,14 @@
 # Wealth 2  Privacy Policy
 
-Updated on January 30, 2021: Launch of Wealth+ 2.
+Updated on January 30, 2021: Launch of Wealth 2.
 
 ### By Andrew Little
 
-In all of the apps that I create, trust and privacy are of paramount importance. The apps are never trying to be subversive when it comes to your personal data, and are designed only for your enjoyment. This policy lays out the details of how your privacy is protected in Wealth+.
+In all of the apps that I create, trust and privacy are of paramount importance. The apps are never trying to be subversive when it comes to your personal data, and are designed only for your enjoyment. This policy lays out the details of how your privacy is protected in Wealth 2.
 
 ## Financial Data
 
-In Wealth+ 2, we utilize iCloud/[CloudKit](https://support.apple.com/en-ca/guide/security/sec3d52c0374/web) as the system of record for your data. Only you will be able to read the data stored in the system. We promise that your data will *never* be accessed or sold. In fact, we cannot access your data as it is stored in an iCloud database that is private to you.  
+In Wealth 2, we utilize iCloud®/[CloudKit](https://support.apple.com/en-ca/guide/security/sec3d52c0374/web) as the system of record for your data. Only you will be able to read the data stored in the system. We promise that your data will *never* be accessed or sold. In fact, we cannot access your data as it is stored in an iCloud database that is private to you.  
 
 ## Usage Analytics
 
@@ -29,4 +29,4 @@ Andrew Little
 
 If we decide to change our privacy policy, we will post those changes on this page. Summary of changes so far:
 * Jan 30, 2021: Initial version
- 
+* March 8, 2021: Updated with logging and crash reporting 
