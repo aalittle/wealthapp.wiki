@@ -17,11 +17,10 @@ Usage analytics are *only* used for the purposes of improving the functionality 
 ## Logging
 
 The app creates a local log of actions that you can optionally send to us with your email feedback. This log sharing is completely within your control. Please know that there is no personally identifiable, or sensitive information, shared as part of the log records. These are designed only to inform what actions were taken in the app which led to an issue we're trying to diagnose. Here are examples of a few such records:   
-'''
-2021/03/08 01:50:52:758  more-menu | Email feedback view displayed
-2021/03/08 01:51:10:607  more-menu | Legacy import view displayed
-2021/03/08 01:51:15:039  legacy-import | Backup list retrieved from iCloud
-'''
+
+    2021/03/08 01:50:52:758  more-menu | Email feedback view displayed
+    2021/03/08 01:51:10:607  more-menu | Legacy import view displayed
+    2021/03/08 01:51:15:039  legacy-import | Backup list retrieved from iCloud
 
 ## Crash Data
 
