@@ -1,5 +1,3 @@
-# Wealth 2  Privacy Policy
-
 Updated on January 30, 2021: Launch of Wealth 2.
 
 ### By Andrew Little
